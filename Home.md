@@ -15,5 +15,7 @@ Prerequisite: Ubuntu 14.04.  Install Docker - https://docs.docker.com/engine/ins
 ## DockerHub
 
 The Calico Universe package retrieves the Calico container.
+
 GitHub: https://github.com/projectcalico/calico-containers
+
 DockerHub: https://hub.docker.com/r/calico/node/
